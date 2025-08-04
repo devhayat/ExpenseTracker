@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base Colors -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Custom Pastel Palette -->
+    <color name="pastel_pink">#FFD1DC</color>
+    <color name="pastel_blue">#A7D9F0</color>
+    <color name="pastel_green">#C8E6C9</color>
+    <color name="pastel_yellow">#FFFACD</color>
+    <color name="pastel_purple">#E0BBE4</color>
+
+    <!-- Gradient Colors -->
+    <color name="gradient_start_light">#8EC5FC</color>
+    <color name="gradient_end_light">#E0C3FC</color>
+    <color name="gradient_start_dark">#2C3E50</color>
+    <color name="gradient_end_dark">#4CA1AF</color>
+
+    <!-- Glassmorphism Colors -->
+    <color name="glass_background_light">#CCFFFFFF</color> <!-- 80% white -->
+    <color name="glass_border_light">#33FFFFFF</color> <!-- 20% white -->
+    <color name="glass_background_dark">#33000000</color> <!-- 20% black -->
+    <color name="glass_border_dark">#66000000</color> <!-- 40% black -->
+
+    <!-- Text Colors -->
+    <color name="text_primary_light">#333333</color>
+    <color name="text_secondary_light">#666666</color>
+    <color name="text_primary_dark">#EEEEEE</color>
+    <color name="text_secondary_dark">#BBBBBB</color>
+
+    <!-- Accent Colors -->
+    <color name="accent_color_1">#FF6B6B</color> <!-- Reddish -->
+    <color name="accent_color_2">#4ECDC4</color> <!-- Cyan -->
+    <color name="accent_color_3">#FFC145</color> <!-- Orange -->
+    <color name="accent_color_4">#C7F0BD</color> <!-- Light Green -->
+</resources>

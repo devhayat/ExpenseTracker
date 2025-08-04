@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.ExpenseTracker" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/teal_200</item>
+        <item name="colorSecondaryVariant">@color/teal_700</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor" tools:targetApi="l">?attr/colorPrimaryVariant</item>
+        <!-- Customize your theme here. -->
+        <item name="android:fontFamily">@font/font_ghar</item>
+        <item name="fontFamily">@font/font_ghar</item>
+
+
+    </style>
+    <style name="TextAppearance.ExpenseTracker.Font3" parent="TextAppearance.MaterialComponents.Body1">
+        <item name="fontFamily">@font/font_3</item>
+    </style>
+
+    <!-- Splash Screen Theme -->
+    <style name="Theme.ExpenseTracker.Splash" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowBackground">@drawable/main_bg_gradient</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+    <!-- Glassmorphism Card Style -->
+    <style name="Widget.ExpenseTracker.GlassCard" parent="Widget.MaterialComponents.CardView">
+        <item name="cardBackgroundColor">@color/glass_background_light</item>
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">8dp</item>
+        <item name="strokeColor">@color/glass_border_light</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <!-- Gradient Button Style -->
+    <style name="Widget.ExpenseTracker.GradientButton" parent="Widget.MaterialComponents.Button">
+        <item name="android:background">@drawable/grad_button</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:paddingStart">24dp</item>
+        <item name="android:paddingEnd">24dp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:gravity">center</item>
+        <item name="android:foreground">?attr/selectableItemBackground</item>
+        <item name="cornerRadius">12dp</item>
+    </style>
+
+    <!-- Glassmorphism EditText Style -->
+    <style name="Widget.ExpenseTracker.GlassEditText" parent="Widget.MaterialComponents.TextInputEditText.OutlinedBox">
+        <item name="android:background">@drawable/bg_glass_card</item>
+        <item name="android:textColor">@color/text_primary_light</item>
+        <item name="android:textColorHint">@color/text_secondary_light</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:singleLine">true</item>
+    </style>
+
+    <!-- Dark Mode Overrides -->
+    <style name="Theme.ExpenseTracker.Dark" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/gradient_start_dark</item>
+        <item name="colorPrimaryVariant">@color/gradient_end_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:statusBarColor" tools:targetApi="l">?attr/colorPrimaryVariant</item>
+        <item name="android:windowBackground">@drawable/main_bg_gradient_dark</item>
+        <item name="android:textColorPrimary">@color/text_primary_dark</item>
+        <item name="android:textColorSecondary">@color/text_secondary_dark</item>
+    </style>
+
+    <style name="Widget.ExpenseTracker.GlassCard.Dark" parent="Widget.ExpenseTracker.GlassCard">
+        <item name="cardBackgroundColor">@color/glass_background_dark</item>
+        <item name="strokeColor">@color/glass_border_dark</item>
+    </style>
+
+    <style name="Widget.ExpenseTracker.GlassEditText.Dark" parent="Widget.ExpenseTracker.GlassEditText">
+        <item name="android:background">@drawable/bg_glass_card_dark</item>
+        <item name="android:textColor">@color/text_primary_dark</item>
+        <item name="android:textColorHint">@color/text_secondary_dark</item>
+    </style>
+
+</resources>

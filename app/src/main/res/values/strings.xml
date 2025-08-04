@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Expense Tracker</string>
+    <string name="welcome_back">Welcome, %s!</string>
+    <string name="budget_streak">Budget Streak: %d days</string>
+    <string name="login_title">Login</string>
+    <string name="register_title">Register</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Password</string>
+    <string name="display_name_hint">Display Name</string>
+    <string name="login_button">Login</string>
+    <string name="register_button">Register</string>
+    <string name="no_account_prompt">Don\'t have an account? Register</string>
+    <string name="already_have_account_prompt">Already have an account? Login</string>
+    <string name="add_expense_title">Add New Expense</string>
+    <string name="expense_title_hint">Expense Title</string>
+    <string name="expense_amount_hint">Amount</string>
+    <string name="expense_category_hint">Category</string>
+    <string name="add_expense_button">Add Expense</string>
+    <string name="home_tab">Home</string>
+    <string name="analytics_tab">Analytics</string>
+    <string name="profile_tab">Profile</string>
+    <string name="select_emoji">Select Emoji</string>
+    <string name="recent_expenses">Recent Expenses</string>
+</resources>

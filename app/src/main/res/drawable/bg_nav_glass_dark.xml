@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Shadow for dark mode -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners
+                android:topLeftRadius="24dp"
+                android:topRightRadius="24dp" />
+            <solid android:color="#1AFFFFFF" /> <!-- Semi-transparent white for shadow in dark mode -->
+            <padding
+                android:bottom="2dp"
+                android:left="0dp"
+                android:right="0dp"
+                android:top="0dp" />
+        </shape>
+    </item>
+    <!-- Dark Glass background -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners
+                android:topLeftRadius="24dp"
+                android:topRightRadius="24dp" />
+            <solid android:color="@color/glass_background_dark" /> <!-- Using dark glass background -->
+            <stroke
+                android:width="1dp"
+                android:color="@color/glass_border_dark" /> <!-- Using dark glass border -->
+        </shape>
+    </item>
+</layer-list>
